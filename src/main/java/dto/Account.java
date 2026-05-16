@@ -14,7 +14,7 @@ public record Account(String name,
 
     public static Account oleg() {
         return new Account(
-                "Olegush56721233",
+                "Oleg88",
                 "937060",
                 "93706016",
                 "www.avito.ru",
@@ -42,5 +42,9 @@ public record Account(String name,
                 "4545",
                 "Analyst"
         );
+    }
+
+    public static Account olegRecordWithFactory() {
+        return AccountFactory.getAccountRecord("Analyst");
     }
 }

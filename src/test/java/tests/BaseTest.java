@@ -6,7 +6,13 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
-import pages.*;
+import pages.AccountPage;
+import pages.CreateAccountPage;
+import pages.CreateContactPage;
+import pages.WelcomePage;
+import step.CreateAccountStep;
+import step.CreateContactStep;
+import step.LoginStep;
 
 import java.time.Duration;
 import java.util.HashMap;
@@ -16,10 +22,12 @@ public class BaseTest {
     protected WebDriver driver;
 
     protected CreateAccountPage createAccountPage;
-    protected LoginPage loginPage;
     protected AccountPage accountPage;
     protected WelcomePage welcomePage;
     protected CreateContactPage createContactPage;
+    protected LoginStep loginStep;
+    protected CreateAccountStep createAccountStep;
+    protected CreateContactStep createContactStep;
 
     @BeforeMethod(alwaysRun = true, description = "Настройка браузера")
     public void setUp() {
@@ -38,10 +46,12 @@ public class BaseTest {
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 
         createAccountPage = new CreateAccountPage(driver);
-        loginPage = new LoginPage(driver);
         accountPage = new AccountPage(driver);
         welcomePage = new WelcomePage(driver);
         createContactPage = new CreateContactPage(driver);
+        loginStep = new LoginStep(driver);
+        createAccountStep = new CreateAccountStep(driver);
+        createContactStep = new CreateContactStep(driver);
     }
 
     @AfterMethod(alwaysRun = true, description = "Закрытие браузера")
