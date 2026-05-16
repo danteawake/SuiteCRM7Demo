@@ -1,7 +1,8 @@
 package tests;
 
 import dto.User;
-import io.qameta.allure.*;
+import io.qameta.allure.Description;
+import io.qameta.allure.Owner;
 import org.testng.annotations.Test;
 
 import static org.testng.AssertJUnit.assertEquals;

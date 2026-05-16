@@ -16,8 +16,7 @@ public class AccountFactory {
                 faker.address().city(),
                 faker.address().state(),
                 faker.address().state(),
-                dropdownChoice
-        );
+                dropdownChoice);
     }
 
     public static AccountLombok getAccountLombok(String dropdownChoice) {
@@ -33,7 +32,6 @@ public class AccountFactory {
                 faker.address().city(),
                 faker.address().state(),
                 faker.address().state(),
-                dropdownChoice
-        );
+                dropdownChoice);
     }
 }

@@ -17,7 +17,7 @@ public class AddressTextAres {
     }
 
     public void write(String text) {
-        log.info("Writing '{}' in to '{}' in address '{}'", text, label,addressLabel);
+        log.info("Writing '{}' in to '{}' in address '{}'", text, label, addressLabel);
         driver.findElement
                 (By.xpath(String.format("//*[contains(text(), '%s')]/ancestor::" +
                         "div[contains(@class, 'edit-view-row-item')]" +

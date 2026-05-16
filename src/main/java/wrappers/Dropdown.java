@@ -15,7 +15,7 @@ public class Dropdown {
     }
 
     public void select(String option) {
-        log.info("Selecting '{}' inside dropdown '{}'",option,label);
+        log.info("Selecting '{}' inside dropdown '{}'", option, label);
         String SELECT_PATTERN = "//*[contains(text(),'%s')" +
                 " and contains(@class,'label')]" +
                 "/following-sibling::div//";
